@@ -1,6 +1,8 @@
 # Solana Bars 1217 — defensive core + cross-sectional mean reversion
 
 [![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
+![rank](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/dikadavidsatu/solana-bars-1217/rank.svg)
+![reward](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/dikadavidsatu/solana-bars-1217/reward.svg)
 
 Entry for the [Free Solana Hourly Bars Sprint: 72h Net PnL](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
 on make.fun: a deterministic, offline hourly trading bot for the
